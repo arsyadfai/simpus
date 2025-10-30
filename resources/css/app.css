@@ -1,0 +1,28 @@
+/*
+Ini adalah 3 baris standar Tailwind.
+Pastikan mereka ada di paling atas.
+*/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+Di sini kita tambahkan CSS kustom kita menggunakan @layer.
+Ini adalah cara yang "benar" di Tailwind.
+*/
+@layer components {
+  /* Ini adalah class background gradien gelap statis (tidak bergerak)
+     yang Abang minta.
+  */
+  .dark-gradient-background {
+    /* Gradien gelap statis (tidak bergerak) */
+    background: linear-gradient(135deg, #1A202C 0%, #2D3748 100%);
+    /* Ukuran 100% agar tidak aneh */
+    background-size: 100% 100%;
+  }
+}
+
+/*
+Tidak ada @keyframes, jadi tidak akan ada animasi kelap-kelip.
+*/
+
